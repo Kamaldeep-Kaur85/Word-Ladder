@@ -69,9 +69,6 @@ word_ladder/
 ├── android/
 │   └── Android configuration
 │
-├── web/
-│   └── Web configuration
-│
 ├── lib/
 │   └── main.dart
 │       ├── WordLadderApp
